@@ -2,7 +2,6 @@ package helppet.com.entities;
 
 import helppet.com.entities.enums.NotificationType;
 import jakarta.persistence.*;
-import lombok.Data;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
