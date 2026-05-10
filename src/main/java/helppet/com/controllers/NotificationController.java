@@ -31,4 +31,9 @@ public class NotificationController {
     public ResponseEntity<?> markAsRead(@PathVariable UUID id) {
         return ResponseEntity.ok(notificationService.markAsRead(id));
     }
+
+    @GetMapping
+    public ResponseEntity<?> getAll() {
+        return ResponseEntity.ok(notificationService.getAll());
+    }
 }

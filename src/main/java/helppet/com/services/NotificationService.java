@@ -46,6 +46,9 @@ public class NotificationService {
     public List<Notification> getUnreadNotifications(UUID userId) {
         return notificationRepository.findByUserIdAndViewedFalse(userId);
     }
+    public List<Notification> getAll() {
+        return notificationRepository.findAll();
+    }
 
     public Notification markAsRead(UUID idNotification) {
 
