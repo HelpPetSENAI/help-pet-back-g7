@@ -32,7 +32,7 @@ public class NotificationController {
         return ResponseEntity.ok(notificationService.markAsRead(id));
     }
 
-    @GetMapping
+    @GetMapping("/get-all")
     public ResponseEntity<?> getAll() {
         return ResponseEntity.ok(notificationService.getAll());
     }
